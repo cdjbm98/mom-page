@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Día de la Madre</title>
+    <meta name="description" content="Una página especial dedicada al Día de las Madres con mucho amor.">
+    
+    <!-- Google Fonts: Playfair Display for elegant headings, Inter for modern body text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Background Animation Container -->
+    <div id="heart-container" class="heart-container" aria-hidden="true"></div>
+
+    <!-- Navigation (Optional, or just a logo text) -->
+    <nav class="navbar hidden-onload">
+        <div class="logo">Para Mamá 🌸</div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero hidden-onload">
+        <div class="hero-content">
+            <h1 class="hero-title">Feliz Día<br><span>Mamá</span></h1>
+            <p class="hero-subtitle">Gracias por tu amor incondicional, tu fuerza y tu infinita paciencia.</p>
+            <a href="#gallery" class="btn-primary">Ver Recuerdos</a>
+        </div>
+        <div class="hero-image-wrapper">
+            <div class="image-frame glass-panel">
+                <img src="assets/img/hero.png" alt="Mamá Hermosa" class="hero-img">
+                <div class="glass-reflection"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="section-header reveal">
+            <h2>Momentos Inolvidables</h2>
+            <p>Un pequeño viaje por los instantes que atesoramos.</p>
+        </div>
+        <div class="carousel-container reveal delay-1">
+            <div class="carousel-track track-left">
+                <!-- Grupo 1 -->
+                <div class="gallery-item"><div class="item-inner"><img src="assets/img/carrousel1_1.jpg" alt="Recuerdo 1"><div class="item-overlay"><span>Sonrisas</span></div></div></div>
+                <div class="gallery-item"><div class="item-inner"><img src="assets/img/carrousel1_2.jpg" alt="Recuerdo 2"><div class="item-overlay"><span>Abrazos</span></div></div></div>
+                <div class="gallery-item"><div class="item-inner"><img src="assets/img/carrousel1_3.png" alt="Recuerdo 3"><div class="item-overlay"><span>Momentos</span></div></div></div>
+                <div class="gallery-item"><div class="item-inner"><img src="assets/img/carrousel1_4.png" alt="Recuerdo 4"><div class="item-overlay"><span>Amor</span></div></div></div>
+                <div class="gallery-item"><div class="item-inner"><img src="assets/img/carrousel1_5.jpg" alt="Recuerdo 5"><div class="item-overlay"><span>Cariño</span></div></div></div>
+
+                <!-- Duplicado Grupo 1 para infinite scroll -->
+                <div class="gallery-item"><div class="item-inner"><img src="assets/img/carrousel1_1.jpg" alt="Recuerdo 1"><div class="item-overlay"><span>Sonrisas</span></div></div></div>
+                <div class="gallery-item"><div class="item-inner"><img src="assets/img/carrousel1_2.jpg" alt="Recuerdo 2"><div class="item-overlay"><span>Abrazos</span></div></div></div>
+                <div class="gallery-item"><div class="item-inner"><img src="assets/img/carrousel1_3.png" alt="Recuerdo 3"><div class="item-overlay"><span>Momentos</span></div></div></div>
+                <div class="gallery-item"><div class="item-inner"><img src="assets/img/carrousel1_4.png" alt="Recuerdo 4"><div class="item-overlay"><span>Amor</span></div></div></div>
+                <div class="gallery-item"><div class="item-inner"><img src="assets/img/carrousel1_5.jpg" alt="Recuerdo 5"><div class="item-overlay"><span>Cariño</span></div></div></div>
+            </div>
+        </div>
+        <div class="carousel-container reveal delay-2" style="margin-top: 2rem;">
+            <div class="carousel-track track-right">
+                <!-- Grupo 2 -->
+                <div class="gallery-item"><div class="item-inner"><img src="assets/img/carrousel2_1.jpg" alt="Recuerdo 1"><div class="item-overlay"><span>Sonrisas</span></div></div></div>
+                <div class="gallery-item"><div class="item-inner"><img src="assets/img/carrousel2_2.jpg" alt="Recuerdo 2"><div class="item-overlay"><span>Abrazos</span></div></div></div>
+                <div class="gallery-item"><div class="item-inner"><img src="assets/img/carrousel2_3.jpg" alt="Recuerdo 3"><div class="item-overlay"><span>Momentos</span></div></div></div>
+                <div class="gallery-item"><div class="item-inner"><img src="assets/img/carrousel2_4.jpg" alt="Recuerdo 4"><div class="item-overlay"><span>Amor</span></div></div></div>
+                <div class="gallery-item"><div class="item-inner"><img src="assets/img/carrousel2_5.jpg" alt="Recuerdo 5"><div class="item-overlay"><span>Cariño</span></div></div></div>
+
+                <!-- Duplicado Grupo 2 para infinite scroll -->
+                <div class="gallery-item"><div class="item-inner"><img src="assets/img/carrousel2_1.jpg" alt="Recuerdo 1"><div class="item-overlay"><span>Sonrisas</span></div></div></div>
+                <div class="gallery-item"><div class="item-inner"><img src="assets/img/carrousel2_2.jpg" alt="Recuerdo 2"><div class="item-overlay"><span>Abrazos</span></div></div></div>
+                <div class="gallery-item"><div class="item-inner"><img src="assets/img/carrousel2_3.jpg" alt="Recuerdo 3"><div class="item-overlay"><span>Momentos</span></div></div></div>
+                <div class="gallery-item"><div class="item-inner"><img src="assets/img/carrousel2_4.jpg" alt="Recuerdo 4"><div class="item-overlay"><span>Amor</span></div></div></div>
+                <div class="gallery-item"><div class="item-inner"><img src="assets/img/carrousel2_5.jpg" alt="Recuerdo 5"><div class="item-overlay"><span>Cariño</span></div></div></div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Video & Message Section -->
+    <section class="video-section reveal">
+        <div class="video-container glass-panel">
+            <div class="video-text">
+                <h2>Un Mensaje para Ti</h2>
+                <p>Te mereces el mundo entero. gracias por ser mi madre y apoyarme siempre, te amo mucho</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer reveal">
+        <p>Hecho con ❤️ para la mejor mamá del mundo.</p>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
